@@ -53,12 +53,18 @@ Confirmed via research (July 2026):
 
 ### MLA contact data
 - Primary: Karnataka Legislative Assembly official PDF — kla.kar.nic.in/assembly/member/16membersaddress_eng.pdf ("List of Members with Address and Telephone Numbers," as on 18-06-2024). Contains name, constituency, address, mobile, landline, party, and official email in the pattern `<constituency>.mla@karnataka.gov.in`.
+  - **Sourced 2026-07-26**: the URL now serves a newer edition dated 10-11-2025. All 28 Bengaluru
+    Urban MLAs transcribed into `src/data/contacts/constituencies.json` — see `src/data/README.md`.
 - Mirrored on OpenCity (data.opencity.in) if the .kar.nic.in PDF link breaks.
 - Cross-check / enrich: MyNeta.info (ADR/National Election Watch) for affidavit data. ECI ECINET "Know Your Candidate" module.
 - Bengaluru Urban district has exactly **28 assembly constituencies**.
 
 ### MP contact data
 - Lok Sabha official site + PRS Legislative Research. Bengaluru is covered by ~4 LS seats (North, Central, South, Rural, Chikkaballapur edge).
+  - **Sourced 2026-07-26**: confirmed exactly 5 covering seats (North, Central, South, Rural,
+    Chikkballapur), all 2024-elected names populated. Only 2 of 5 (Bangalore Central, Bangalore
+    South) have a verified contact — sansad.in, the authoritative member directory, returned HTTP
+    503 to every fetch attempt this session. Retry it before assuming the other 3 can't be sourced.
 
 ### Ward officer / police / RWA
 - Ward officer: GBA/corporation zonal office directories. No single clean dataset, expect manual compilation.
@@ -68,7 +74,7 @@ Confirmed via research (July 2026):
 ## 5. Tech stack
 
 - **Boundary matching**: Turf.js, `booleanPointInPolygon`. Standard pattern: geocode address → point → test against AC polygon set → test against ward polygon set (two separate joins, not one).
-- **Geocoding API**: not yet finalized, this is an open decision (see section 9). Candidates from research:
+- **Geocoding API**: **decided 2026-07-26 — Google Maps Geocoding**, wired in `src/lib/geocode.ts` (see section 9). Candidates considered:
   - Ola Maps (Krutrim): India-tuned, large free tier (up to 500K calls/month per some plans). Try first given cost.
   - Google Maps Geocoding API: best raw accuracy for messy Indian addresses. India-specific pricing ~$1.50/1,000 after 10K free/month (post-2025 pricing). Note: results generally cannot be stored permanently beyond 30-day caching under Google's terms, this affects caching architecture.
   - MapmyIndia/Mappls: mature Indian provider, custom pricing, strong local POI coverage.
@@ -110,15 +116,32 @@ Lookup log (if stored at all)
 1. Convert AC and ward source files to GeoJSON.
 2. Test ~20+ known Bengaluru addresses spanning multiple ACs and wards (include addresses near AC/ward borders, and the AC known to span multiple corporations — RR Nagar).
 3. **Threshold: ≥95% correct AC assignment on the test set.** Below that, do not ship, source better polygons or add a manual-confirm step in the UI first.
+   - **Status as of 2026-07-26**: `npm run validate:boundaries` (a 369-ward cross-check against
+     each ward's officially-notified AC, used in place of hand-picking 20 addresses) reports
+     **93.0%**. A second, independent AC boundary source hits the same ceiling, so this is real
+     imprecision in the underlying 2008 ECI-digitized boundaries, not a bad download — see
+     `src/data/README.md` for the affected areas. Gate not yet cleared; UI carries a visible
+     accuracy disclaimer in the meantime.
 4. Verify a sample of the `<constituency>.mla@karnataka.gov.in` emails are live/monitored, not just present in the PDF.
 5. Benchmark the chosen geocoder against ~100 real Bengaluru addresses (include apartment complexes, layout-only addresses, and landmark-based addresses, these are common failure modes for Indian geocoding).
 
 ## 9. Open decisions (need Keerthan's call before or during build, do not silently assume)
 
-- Final geocoder choice: Ola Maps vs Google vs Mappls. Recommendation: start with Ola (cost), fall back to Google if mis-geocode rate on the 100-address benchmark exceeds 10%.
-- Whether to add a manual "confirm your constituency" step in the UI for addresses near boundary edges (recommended, given known boundary-data imprecision).
-- Whether v1 includes police stations and MP at launch, or ships MLA-only first and adds the rest in a fast-follow. Recommendation in the research report: MLA lookup first, then layer in ward officer + police + MP, hold RWA and corporator for later.
-- Domain/brand name: do not use "MyNeta" or confusingly similar names, it is a registered trademark (Citizen First Technologies Pvt. Ltd.) and there's also the unrelated ADR-run myneta.info.
+- ~~Final geocoder choice~~ **Decided 2026-07-26: Google Maps Geocoding**, not the Ola-first
+  recommendation below. Wired in `src/lib/geocode.ts`; not yet benchmarked against the 100-address
+  set since no `GOOGLE_MAPS_API_KEY` has been supplied yet. (Original recommendation for reference:
+  start with Ola Maps for cost, fall back to Google if mis-geocode rate exceeds 10%.)
+- ~~Manual "confirm your constituency" step~~ **Decided/implemented 2026-07-26**: the UI shows a
+  dynamic edge-boundary confirm banner (`needsManualConfirm`) plus a permanent accuracy disclaimer
+  given the 93% validation-gate result in section 8.
+- ~~Whether v1 includes police stations and MP at launch vs. MLA-only first~~ **Decided
+  2026-07-26: full stack at launch** (AC/MLA + ward/ward-officer + police + MP together), not the
+  MLA-first fast-follow recommendation. Police station and RWA data remain unsourced regardless —
+  no clean open dataset exists for either (see `src/data/README.md`), so this is a real gap against
+  the "full stack" decision until it's sourced, not a MLA-only launch by choice.
+- Domain/brand name: still open. Do not use "MyNeta" or confusingly similar names, it is a
+  registered trademark (Citizen First Technologies Pvt. Ltd.) and there's also the unrelated
+  ADR-run myneta.info.
 
 ## 10. Explicitly out of scope for v1
 
