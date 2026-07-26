@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "validate:boundaries": "node scripts/validate-boundaries.mjs"
   },
   "dependencies": {
     "@turf/turf": "^7.3.5",

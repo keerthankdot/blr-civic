@@ -30,6 +30,14 @@ export function LookupResults({ result }: { result: LookupResult }) {
 
       <p className="text-sm text-zinc-500">Matched to: {result.point.formattedAddress}</p>
 
+      <p className="text-xs text-zinc-400">
+        Constituency boundary data currently checks out at ~93% accuracy against an independent
+        cross-check (see <code>npm run validate:boundaries</code>), short of our 95% bar — most
+        errors cluster around the K.R. Pura/Mahadevapura and Dasarahalli/RR Nagar/Yeshvanthapura
+        areas. If this matters for something formal, double-check against the official sources
+        cited above.
+      </p>
+
       <Card title="Assembly Constituency & MLA">
         {result.constituency ? (
           <div className="flex flex-col gap-1">

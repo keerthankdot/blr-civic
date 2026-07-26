@@ -1,1 +1,3323 @@
-[]
+[
+  {
+    "wardId": "Central-24",
+    "wardName": "Agaram",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-46",
+    "wardName": "Yamalur",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-2",
+    "wardName": "Akash Ward",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-21",
+    "wardName": "Kogilu",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-25",
+    "wardName": "Vinayaka Layout",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-16",
+    "wardName": "Ullal",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-24",
+    "wardName": "Jnana Bharathi Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-46",
+    "wardName": "Cheluvadi Palya",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-43",
+    "wardName": "Devaraj Urs Ward",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-13",
+    "wardName": "Kodigehalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-16",
+    "wardName": "Kotthur",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-14",
+    "wardName": "K.R Pura",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-64",
+    "wardName": "Shivanagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-36",
+    "wardName": "Beguru",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-5",
+    "wardName": "Hoysala Nagara East",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-7",
+    "wardName": "Byrasandra",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-15",
+    "wardName": "Ramamurthy Nagara",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-5",
+    "wardName": "Shivajinagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-29",
+    "wardName": "Kormangala West",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-41",
+    "wardName": "V.V Puram",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-8",
+    "wardName": "Tilak Nagara",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-23",
+    "wardName": "Jogpalya",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-65",
+    "wardName": "Manjunath Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-66",
+    "wardName": "Sane Guruvana Halli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-77",
+    "wardName": "Maruthi Mandira Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-34",
+    "wardName": "Subbayanapalya",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-20",
+    "wardName": "Hemmigepura",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-8",
+    "wardName": "T.C Palya",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-47",
+    "wardName": "Bellanduru",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-71",
+    "wardName": "Thimmenahalli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-2",
+    "wardName": "Kadirenahalli",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-48",
+    "wardName": "Mathikere",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-20",
+    "wardName": "Kodihalli",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-71",
+    "wardName": "Nele Maheshwaramma Temple Ward",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-34",
+    "wardName": "Peenya",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-7",
+    "wardName": "Rajagopala Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-93",
+    "wardName": "Avalahalli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-2",
+    "wardName": "Horamavu",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-4",
+    "wardName": "Babusab Palya",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-20",
+    "wardName": "A Narayanapura",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-27",
+    "wardName": "Vibhootipura",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-39",
+    "wardName": "Gottigere",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-54",
+    "wardName": "Kengal Hanumanthaiah South",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-40",
+    "wardName": "Shakthi Nagar",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-3",
+    "wardName": "Yelahanka Old Town",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-37",
+    "wardName": "Jeevanahalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-55",
+    "wardName": "Bhuvaneshwari Nagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-1",
+    "wardName": "K Narayanapura",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-88",
+    "wardName": "Sangolli Rayanna Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-87",
+    "wardName": "K.P Agrahara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-4",
+    "wardName": "Banashankari Temple Ward",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-20",
+    "wardName": "Madiwala",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-39",
+    "wardName": "Hagaduru",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-13",
+    "wardName": "Krishnaiahnapalya",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-63",
+    "wardName": "Okalipuram",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-39",
+    "wardName": "Kaval Byrasandra",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-45",
+    "wardName": "Konanakunte",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-5",
+    "wardName": "Kane Muneshwara Ward",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-58",
+    "wardName": "Nagashettyhalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-9",
+    "wardName": "Hoysala Nagara Central",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-42",
+    "wardName": "Aruna Asif Ali Ward",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-52",
+    "wardName": "Talagattapura",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-9",
+    "wardName": "N.A.L Layout",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-45",
+    "wardName": "Marathahalli",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-33",
+    "wardName": "S.M Krishna Ward",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-9",
+    "wardName": "Srigandhanagar",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-13",
+    "wardName": "Marenahalli South",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-44",
+    "wardName": "Harinagar",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-102",
+    "wardName": "Hanumanthanagar",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-41",
+    "wardName": "Periyar Nagar",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-25",
+    "wardName": "L.B Shastri Nagar",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-59",
+    "wardName": "Vijaya Bank Layout",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-40",
+    "wardName": "Anjanapura",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-27",
+    "wardName": "Sri Lakshmi Devi Ward",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-35",
+    "wardName": "Kammanahalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-21",
+    "wardName": "Chikka Adugodi",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-18",
+    "wardName": "Viswamanava Kuvempu Ward",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-54",
+    "wardName": "Subedarpalya",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-51",
+    "wardName": "Subramanyapura",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-35",
+    "wardName": "Goraguntepalya",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-28",
+    "wardName": "Kottegepalya",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-3",
+    "wardName": "Nelagadaranahalli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-45",
+    "wardName": "Kushal Nagar",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-29",
+    "wardName": "Austin Town",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-38",
+    "wardName": "Nandini Layout",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-22",
+    "wardName": "Bangarappa Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-5",
+    "wardName": "Yelahanka Satellite Town",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-57",
+    "wardName": "Kuvempu Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-73",
+    "wardName": "Dr. Vishnuvardhan Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-107",
+    "wardName": "Dharmagiri Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-27",
+    "wardName": "Srigandada Kaval",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-25",
+    "wardName": "Govindapura",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-81",
+    "wardName": "Nayanda Halli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-10",
+    "wardName": "Abdul Kalam Nagar",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-49",
+    "wardName": "Shivanasamudra Ward",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-62",
+    "wardName": "Devarachikkanahalli",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-17",
+    "wardName": "Kaggadasapura",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-43",
+    "wardName": "Bheereshwara Nagar",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-42",
+    "wardName": "RBI Layout",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-1",
+    "wardName": "Ramaswamy Palya",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-28",
+    "wardName": "Byrathi",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-72",
+    "wardName": "Dasarahalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-69",
+    "wardName": "Agrahara Dasarahalli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-97",
+    "wardName": "Srinivasa Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-16",
+    "wardName": "Amruthahalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-1",
+    "wardName": "Padmanabhanagara",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-86",
+    "wardName": "Vidyaranyanagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-4",
+    "wardName": "Sampangirama Nagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-8",
+    "wardName": "Halasuru",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-89",
+    "wardName": "Bapuji Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-26",
+    "wardName": "Mallathahalli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-69",
+    "wardName": "Bagalagunte",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-11",
+    "wardName": "Basavanapura",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-41",
+    "wardName": "Nagapura",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-79",
+    "wardName": "Nagarbhavi",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-10",
+    "wardName": "Medahalli",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-4",
+    "wardName": "Parvathi Nagar",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-15",
+    "wardName": "Byadarahalli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-6",
+    "wardName": "Gowdanapalya",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-18",
+    "wardName": "Dooravaninagar",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-29",
+    "wardName": "Hoodi",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-60",
+    "wardName": "Prakash Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-58",
+    "wardName": "Dayanand Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-55",
+    "wardName": "Puttenahalli",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-23",
+    "wardName": "Rajarajeshwari Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-33",
+    "wardName": "Dharmaraya Swamy Temple Ward",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-70",
+    "wardName": "Dr Rajkumar Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-19",
+    "wardName": "New Tavarekere",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-14",
+    "wardName": "Nagavarapalya",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-49",
+    "wardName": "Aramane Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-50",
+    "wardName": "Sarvabhouma Nagar",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-32",
+    "wardName": "Banaswadi",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-14",
+    "wardName": "Herohalli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-59",
+    "wardName": "Bandi Reddy Circle Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-82",
+    "wardName": "Attigupe",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-80",
+    "wardName": "Chandra Layout",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-35",
+    "wardName": "Hombegowda Nagara",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-70",
+    "wardName": "Iblur",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-42",
+    "wardName": "Priyadarshini Ward",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-95",
+    "wardName": "Swamy Vivekananda Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-32",
+    "wardName": "Kudlu",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-27",
+    "wardName": "K.G.Halli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-25",
+    "wardName": "National Games Village",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-83",
+    "wardName": "Hampi Nagar",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-68",
+    "wardName": "Mallasandra",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-70",
+    "wardName": "Manjunatha Nagar",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-48",
+    "wardName": "Vasanthapura",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-63",
+    "wardName": "Rajajinagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-12",
+    "wardName": "Andrahalli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-22",
+    "wardName": "S.G Palya",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-23",
+    "wardName": "Sangama Ward",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-21",
+    "wardName": "Mylasandra",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-46",
+    "wardName": "Sagayapuram",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-68",
+    "wardName": "Kamakshipalya",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-36",
+    "wardName": "Someshwara Nagara",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-47",
+    "wardName": "Pulakeshi Nagar",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-23",
+    "wardName": "Lakkasandra",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-53",
+    "wardName": "Jaraganahalli",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-24",
+    "wardName": "HBR Layout",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-27",
+    "wardName": "Ambedkarnagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-19",
+    "wardName": "Kengeri",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-12",
+    "wardName": "Pattabhirama Nagara",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-7",
+    "wardName": "K Kamaraj Ward",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-33",
+    "wardName": "Lakshmi Devi Nagar",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-92",
+    "wardName": "Muneshwara Block",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-18",
+    "wardName": "Kengal Hanumanthaiah West",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-56",
+    "wardName": "Gayathri Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-55",
+    "wardName": "Subramanyanagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-32",
+    "wardName": "Channasandra",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-60",
+    "wardName": "Jalahalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-40",
+    "wardName": "Ashoka Pillar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-19",
+    "wardName": "K.S. Nissar Ahmed Ward",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-31",
+    "wardName": "Kadugodi",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-49",
+    "wardName": "Uttarahalli",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-90",
+    "wardName": "Krishnadevaraya ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-15",
+    "wardName": "Byatarayanapura",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-65",
+    "wardName": "Garvebavi Palya",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-13",
+    "wardName": "Nada prabhu Kempegowda Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-31",
+    "wardName": "Kasavanahalli",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-41",
+    "wardName": "Munnenkolalu",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-37",
+    "wardName": "BHEL Ward",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-52",
+    "wardName": "Kodandarampura",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-71",
+    "wardName": "Agara",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-40",
+    "wardName": "Varthur",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-47",
+    "wardName": "Chandranagara",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-10",
+    "wardName": "Sunkadakatte",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-31",
+    "wardName": "Kalyanagar",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-46",
+    "wardName": "Yelachenahalli",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-37",
+    "wardName": "Yelenahalli",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-51",
+    "wardName": "Rajamahal",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-14",
+    "wardName": "Rajiv Gandhi Nagar",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-2",
+    "wardName": "Chokkasandra",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-31",
+    "wardName": "Freedom Fighter Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-35",
+    "wardName": "Garudachar Palya",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-5",
+    "wardName": "Rajeshwarinagar",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-37",
+    "wardName": "Kundalahalli",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-74",
+    "wardName": "Pattegar Palya",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-11",
+    "wardName": "Dodda Bidarakallu",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-45",
+    "wardName": "K.R Market",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-112",
+    "wardName": "Hosakerehalli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-63",
+    "wardName": "J.P PARK",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-41",
+    "wardName": "Kothanur",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-22",
+    "wardName": "Domluru",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-48",
+    "wardName": "S.K Garden",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-6",
+    "wardName": "Bharathi Nagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-17",
+    "wardName": "N.S Palya",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-32",
+    "wardName": "Laggere",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-100",
+    "wardName": "Srinagar",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-60",
+    "wardName": "Seshadripuram",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-34",
+    "wardName": "D.V Gundappa Ward",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-96",
+    "wardName": "Kathriguppe",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-10",
+    "wardName": "Cox Town",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-17",
+    "wardName": "Nagadevanahalli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-30",
+    "wardName": "Vinayakanagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-34",
+    "wardName": "Kaveri Nagara",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-39",
+    "wardName": "Venkat Reddy Nagara",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-50",
+    "wardName": "Dinnur",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-44",
+    "wardName": "Doddanna Nagar",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-66",
+    "wardName": "Kammagondanahalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-31",
+    "wardName": "Shanthinagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-59",
+    "wardName": "Geddalahalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-26",
+    "wardName": "Samadhana Nagar",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-62",
+    "wardName": "Brundavana Nagara",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-103",
+    "wardName": "N.R Colony",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-104",
+    "wardName": "Thyagarajnagar",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-105",
+    "wardName": "Yediyuru",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-99",
+    "wardName": "T.R Shamanna Nagar",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-28",
+    "wardName": "Venkateshpuram",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-101",
+    "wardName": "Kempambudhi Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-25",
+    "wardName": "Ashokanagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-64",
+    "wardName": "Yeshwanthpura",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-36",
+    "wardName": "Maruthi Seva Nagara",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-111",
+    "wardName": "Ittamadu",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-109",
+    "wardName": "Kamakya Layout",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-110",
+    "wardName": "Chikkalasandra",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-61",
+    "wardName": "Dattatreya Ward",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-58",
+    "wardName": "Arakere",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-22",
+    "wardName": "Mahadevapura",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-38",
+    "wardName": "Shampura",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-57",
+    "wardName": "Bhoopasandra",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-42",
+    "wardName": "Sunkenahalli",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-106",
+    "wardName": "Devagiri Temple Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-108",
+    "wardName": "Ganesh Mandira Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-76",
+    "wardName": "Moodalapalya",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-21",
+    "wardName": "Uday Nagar",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-91",
+    "wardName": "Gali Anjaneya Temple Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-40",
+    "wardName": "Mahalakshmipuram",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-56",
+    "wardName": "Doresanipalya",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-56",
+    "wardName": "Hebbal",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-38",
+    "wardName": "Whitefield",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-32",
+    "wardName": "SilverJubilee Park Ward",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-52",
+    "wardName": "Vishwanatha Nagenahalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-29",
+    "wardName": "Lingarajpura",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-23",
+    "wardName": "Hennur",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-33",
+    "wardName": "HRBR Layout",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-50",
+    "wardName": "Gunjur",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-57",
+    "wardName": "Hulimavu",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-6",
+    "wardName": "Doddabettahalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-44",
+    "wardName": "Chamarajpet",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-30",
+    "wardName": "Kacharakanahalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-55",
+    "wardName": "Ganganagar",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-54",
+    "wardName": "Gangenahalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-28",
+    "wardName": "Kormangala East",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-22",
+    "wardName": "Nagavara",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-30",
+    "wardName": "Kempegowda Layout",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-43",
+    "wardName": "Kethamaranahalli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-1",
+    "wardName": "Nagasandra",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-72",
+    "wardName": "Kaveripura",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-45",
+    "wardName": "Shakthi Ganapathi Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-78",
+    "wardName": "Anubhava Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-4",
+    "wardName": "Nyayanga Badavane",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-8",
+    "wardName": "Singapura",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-84",
+    "wardName": "Hosahalli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-1",
+    "wardName": "Raja Kempegowda Ward",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-94",
+    "wardName": "Deepanjali Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-38",
+    "wardName": "Doddakammanahalli",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-10",
+    "wardName": "Vidyaranyapura",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-29",
+    "wardName": "Chowdeshwari Nagar",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-15",
+    "wardName": "Indiranagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-13",
+    "wardName": "Devasandra",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-18",
+    "wardName": "Kempapura",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-66",
+    "wardName": "Singasandra",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-43",
+    "wardName": "Varalakshmi Nagar",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-16",
+    "wardName": "Sarakki",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-15",
+    "wardName": "Shakambarinagara",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-19",
+    "wardName": "Jeevan Bhimanagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-20",
+    "wardName": "Sampigehalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-3",
+    "wardName": "Kumaraswamy Layout",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-65",
+    "wardName": "Abbigere",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-67",
+    "wardName": "Bandepalya",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-18",
+    "wardName": "G.M Palya",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-68",
+    "wardName": "Mangammana Palya",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-12",
+    "wardName": "Thindlu",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-75",
+    "wardName": "Marenahalli West",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-21",
+    "wardName": "Konena Agrahara",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-6",
+    "wardName": "Shivapura",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-58",
+    "wardName": "Chickpete",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-16",
+    "wardName": "New Thippasandra",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-42",
+    "wardName": "Raja Mayura Varma Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-44",
+    "wardName": "Shankar Mutt",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-36",
+    "wardName": "Bharath Aikya Ward",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-51",
+    "wardName": "Old Guddadahalli",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-43",
+    "wardName": "Dodda Nekkundi",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-9",
+    "wardName": "Bhattarahalli",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-3",
+    "wardName": "Vasanth Nagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-36",
+    "wardName": "Nalwadi Krishnaraja Wadiyar Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-37",
+    "wardName": "Dr. Puneeth Rajkumar Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-2",
+    "wardName": "Jayamahal",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-28",
+    "wardName": "Neelasandra",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-35",
+    "wardName": "Vishwapriya Nagara",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-69",
+    "wardName": "Hosapalya",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-59",
+    "wardName": "Nehru Nagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-26",
+    "wardName": "Jagadish Nagar",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-53",
+    "wardName": "Rayapuram",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-33",
+    "wardName": "Naganathapura",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-85",
+    "wardName": "Adi Chunchanagiri Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-52",
+    "wardName": "Padarayanapura",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-53",
+    "wardName": "Malleshwaram",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-26",
+    "wardName": "Ejipura",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-11",
+    "wardName": "Old Baiyappanahalli",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-12",
+    "wardName": "Chikka Devasandra",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-11",
+    "wardName": "Jayanagar East",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-12",
+    "wardName": "Kasturi Nagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-26",
+    "wardName": "Vannarpet",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-49",
+    "wardName": "Kasturbha Nagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-44",
+    "wardName": "Ashwath Nagar",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-3",
+    "wardName": "Chellakere",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-48",
+    "wardName": "Azad Nagar",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-72",
+    "wardName": "HSR Layout",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-62",
+    "wardName": "Swatantra Palya Ward",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-34",
+    "wardName": "Chikkathoguru",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-61",
+    "wardName": "Kodi Chikkanahalli",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-30",
+    "wardName": "Jakkasandra",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-38",
+    "wardName": "Kanakanapalya",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-67",
+    "wardName": "Shettihalli",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-7",
+    "wardName": "Attur",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-62",
+    "wardName": "Rama Mandira",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-67",
+    "wardName": "Basaveshwara Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-56",
+    "wardName": "Gopalpura",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-57",
+    "wardName": "Cottonpete",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-54",
+    "wardName": "Binnypete",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-39",
+    "wardName": "Jai Maruthi Nagar",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-60",
+    "wardName": "Bilekahalli",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-47",
+    "wardName": "IPD Salappa Ward",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-64",
+    "wardName": "Hongasandra",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "Central-50",
+    "wardName": "JJR Nagara",
+    "corporation": "Bengaluru Central",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-63",
+    "wardName": "Bommanahalli",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-61",
+    "wardName": "HMT Ward",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-14",
+    "wardName": "J.P Nagar",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-30",
+    "wardName": "Belathur",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-46",
+    "wardName": "Kamalanagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-47",
+    "wardName": "Vrishabhavathi Nagar",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-98",
+    "wardName": "Ashoka Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-51",
+    "wardName": "Manorayanapalya",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-48",
+    "wardName": "Panathur",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-49",
+    "wardName": "Jaya Chamarajendra Nagara",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-6",
+    "wardName": "Kalkere",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-8",
+    "wardName": "Hegganahalli",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-50",
+    "wardName": "Sadashiva Nagara",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "West-61",
+    "wardName": "Da.Ra. Bendre Ward",
+    "corporation": "Bengaluru West",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-7",
+    "wardName": "K Chennasandra",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-17",
+    "wardName": "Vijinapura",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "East-24",
+    "wardName": "Vignananagara",
+    "corporation": "Bengaluru East",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-19",
+    "wardName": "Thanisandra",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-17",
+    "wardName": "Jakkur",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "South-24",
+    "wardName": "A Adugodi",
+    "corporation": "Bengaluru South",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-9",
+    "wardName": "Kuvempunagara",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-11",
+    "wardName": "Doddabommasandra",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  },
+  {
+    "wardId": "North-53",
+    "wardName": "R.T Nagar",
+    "corporation": "Bengaluru North",
+    "wardOfficerName": null,
+    "wardOfficerContact": null,
+    "corporatorName": null,
+    "corporatorContact": null
+  }
+]
