@@ -164,3 +164,24 @@ Lookup log (if stored at all)
 - Ward + ward officer lookup works using the 369-ward GBA boundaries (officer contact can be partial/manual-sourced, this is expected).
 - No corporator field is populated with fabricated or stale data. Null is correct until the election happens.
 - Privacy policy live, user address not retained beyond caching need, DPDP posture documented.
+
+<!-- playbook:start v1 -->
+## Coding Playbook (v1)
+
+1. **Plan first.** Task touches 3+ files or scope is unclear: enter plan mode. Write the plan. Wait for approval before editing.
+2. **Verify before done.** Run the Verify command in Project Commands. Show its output. Never say "done" without it. No verify command exists: propose one first.
+3. **Parallel work.** One git worktree per task. Never two agents on one branch. Max 3-5 sessions.
+4. **Learn from errors.** When I correct you, propose a one-line rule for this file. Keep rules short and testable.
+5. **Safety.** No skip-permissions. No secrets in code or git. No force push, `reset --hard`, or branch delete without asking. No prod credentials in agent sessions.
+6. **Review gate.** Summarize the diff before any commit. Commit and push only when asked.
+7. **Scope.** Smallest change that solves the problem. No unrelated refactors.
+8. **Simplify pass.** After a big change, remove dead code and duplication you introduced.
+<!-- playbook:end -->
+
+<!-- playbook-commands -->
+### Project Commands
+- Install: npm install
+- Dev: npm run dev
+- Verify: npm run lint && npm run build
+- Single test: TODO
+<!-- /playbook-commands -->
